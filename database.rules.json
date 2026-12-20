@@ -1,0 +1,10 @@
+{
+  "rules": {
+    "rooms": {
+      "$room": {
+        ".read": "$room.matches(/^[A-Za-z0-9_-]{4,40}$/)",
+        ".write": "$room.matches(/^[A-Za-z0-9_-]{4,40}$/)"
+      }
+    }
+  }
+}
