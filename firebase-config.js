@@ -1,9 +1,7 @@
-// 把 Firebase 控制台「專案設定 → 一般 → 您的應用程式 → SDK 設定與設定檔」裡的值貼在這裡。
-// 這些值本來就會出現在網頁中，不是機密。
-window.REDOR_FIREBASE = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT.firebaseapp.com",
-  databaseURL: "https://YOUR_PROJECT-default-rtdb.asia-southeast1.firebasedatabase.app",
-  projectId: "YOUR_PROJECT",
-  appId: "YOUR_APP_ID"
+window.REDOR_FIREBASE={
+  apiKey:"AIzaSyDmp_Pfmb_f78G6_mSNJtOneroLhbxBzwc",
+  authDomain:"redor-d706d.firebaseapp.com",
+  databaseURL:"https://redor-d706d-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId:"redor-d706d",
+  appId:"1:811993550128:web:3c16172a0f3a67c897ccf5"
 };
