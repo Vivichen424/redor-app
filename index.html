@@ -952,6 +952,7 @@ html body .float .wtile.wxk-rain::before{content:none!important}
 html body .float .wtile.wxk-rain .t,html body .float .wtile.wxk-rain small,html body .float .wtile.wxk-rain .wxi{text-shadow:0 1px 6px rgba(20,35,60,.5)}
 html body .wxk-rain .wxv{mix-blend-mode:overlay;opacity:.5;filter:none}
 </style>
+<style id="lk-compact">#lockpage .scr{gap:4px!important}#lockpage .scr-c:not(.oth){padding:3px 12px 3px 8px!important}#lockpage .scr-chips{gap:4px!important}#lockpage .scr-box{gap:5px!important;padding:8px 10px 9px!important}#lockpage .scr-rain{margin:0 0 2px!important;padding:8px 16px!important}#lockpage .scr-oth{padding-top:6px!important;gap:5px!important}#lockpage .scr-ev{padding:2px 4px 0!important}#lockpage .scr-w{padding-top:6px!important;padding-bottom:6px!important}</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="wxlum" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0.45 1.5 0.15 0 -0.05"/><feComponentTransfer><feFuncA type="table" tableValues="0 0.2 0.36 0.44"/><feFuncR type="linear" slope="0.8"/><feFuncG type="linear" slope="0.85"/><feFuncB type="linear" slope="0.95"/></feComponentTransfer></filter></svg>
@@ -1564,7 +1565,7 @@ window.addEventListener('resize',function(){setTimeout(nPos,160);});
 
 var __lkOn=false,__lkTm=null,__lkClk=null;
 var LK_ALWAYS_ON=true,__wl=null;
-var LK_FONT_PLUS=2,LK_CHIP_PLUS=3;
+var LK_FONT_PLUS=5,LK_CHIP_PLUS=3;
 function lkBump(pg){try{var sc=pg.querySelector('.scr');if(!sc||!LK_FONT_PLUS)return;var els=[],sz=[],all=sc.querySelectorAll('*');
   for(var i=0;i<all.length;i++){var e=all[i],has=false;for(var n=e.firstChild;n;n=n.nextSibling){if(n.nodeType===3&&n.nodeValue.trim()){has=true;break;}}
     if(has){els.push(e);sz.push(parseFloat(getComputedStyle(e).fontSize)||0);}}
